@@ -568,4 +568,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0619-biggest-single-number](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0619-biggest-single-number) |
+| [0626-exchange-seats](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0626-exchange-seats) |
 <!---LeetCode Topics End-->
