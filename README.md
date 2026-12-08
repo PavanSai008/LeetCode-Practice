@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0203-remove-linked-list-elements) |
@@ -597,9 +599,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0146-lru-cache) |
 | [0901-online-stock-span](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0901-online-stock-span) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
