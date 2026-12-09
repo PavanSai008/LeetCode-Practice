@@ -447,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1238-circular-permutation-in-binary-representation](https://github.com/PavanSai008/LeetCode-Practice/tree/master/1238-circular-permutation-in-binary-representation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/PavanSai008/LeetCode-Practice/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/PavanSai008/LeetCode-Practice/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/PavanSai008/LeetCode-Practice/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 ## Algorithm X
 |  |
 | ------- |
