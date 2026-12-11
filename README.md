@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0085-maximal-rectangle) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0173-binary-search-tree-iterator](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0234-palindrome-linked-list](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0402-remove-k-digits) |
 | [0503-next-greater-element-ii](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0503-next-greater-element-ii) |
@@ -582,11 +583,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0173-binary-search-tree-iterator](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0662-maximum-width-of-binary-tree](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0662-maximum-width-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0173-binary-search-tree-iterator](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0662-maximum-width-of-binary-tree](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0662-maximum-width-of-binary-tree) |
 ## Database
 |  |
@@ -601,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0146-lru-cache) |
+| [0173-binary-search-tree-iterator](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0901-online-stock-span](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
@@ -610,4 +614,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0146-lru-cache) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0173-binary-search-tree-iterator) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/PavanSai008/LeetCode-Practice/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
